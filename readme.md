@@ -17,7 +17,7 @@
 
 ### ✨ News
 
-* **01/2026** - **SCoPE VLM** has been accepted to **[EACL 2026](https://2026.eacl.org/) Main Conference**! See you in Rabat, Morocco!
+* **01/2026** - **SCoPE VLM** has been accepted to **[EACL 2026](https://aclanthology.org/2026.eacl-long.6/) Main Conference**! See you in Rabat, Morocco!
 * **10/2025** - Our paper is available on [arXiv](https://www.arxiv.org/abs/2510.21850).
 
 ---
