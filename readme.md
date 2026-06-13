@@ -107,9 +107,9 @@ Evaluate the model across multiple document understanding benchmarks.
 
 ---
 
-## 🖥️ GUI Experiments
+## 🖥️ GUI Control Experiments
 
-We provide a specialized setup for GUI agent experiments.
+We provide a specialized setup for GUI control experiments.
 
 **1. Data Preparation**
 Download the dataset from [Google Drive](https://drive.google.com/file/d/12xOV2m62fBUFLhMcWIsFiC6zwV7a2RhI/view).
